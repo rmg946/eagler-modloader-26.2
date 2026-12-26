@@ -13,6 +13,9 @@ multi-key-bindings
 Shulkerboxtooltip
 ukulib
 Crosshair-indicator
+forge-config-api-port
+sodium
+player-animation-library
 
 
 # Not included: Replay Mod and Sodium. Together they made the browser compiler run out of memory
